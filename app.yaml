@@ -1,0 +1,17 @@
+command:
+  - "python"
+  - "app.py"
+
+env:
+  - name: LAKEBASE_SECRET_SCOPE
+    value: "database"
+  - name: LAKEBASE_HOST
+    valueFrom: "lakebase_host"
+  - name: LAKEBASE_ENDPOINT
+    valueFrom: "lakebase_endpoint"
+  - name: MASSIVE_API_BASE_URL
+    value: "https://api.polygon.io"
+  - name: MASSIVE_SECRET_SCOPE
+    value: "massive"
+  - name: MASSIVE_SECRET_KEY
+    value: "api-key"
